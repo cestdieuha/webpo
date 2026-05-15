@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ha Nguyen — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-left">
+    <a class="nav-logo" onclick="showPage('home')" aria-label="Go to home">
+      <img src="lotus.png" alt="Lotus logo">
+    </a>
+    <ul class="nav-links">
+      <li><a onclick="showPage('about')" id="nav-about">About</a></li>
+      <li><a onclick="showPage('projects')" id="nav-projects">Projects</a></li>
+      <li><a onclick="showPage('artwork')" id="nav-artwork">Artwork</a></li>
+      <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+    </ul>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
+    <span id="toggle-icon">&#9790;</span>
+    <span id="toggle-label">Light</span>
+  </button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="page active">
+  <img class="home-logo fade-in" src="honeybear.png" alt="Honeybear logo">
+  <h1 class="home-name fade-in fade-in-d2"> <span>Ha Nguyen</span></h1>
+  <p class="home-eyebrow fade-in fade-in-d1">✦ Portfolio ✦</p>
+  <div class="home-ornament fade-in fade-in-d3">
+  </div>
+  <div class="nav-btn-group fade-in fade-in-d4">
+    <button class="nav-btn nav-btn-primary" onclick="showPage('projects')">View My Work</button>
+    <button class="nav-btn nav-btn-secondary" onclick="showPage('contact')">Get in Touch</button>
+  </div>
+  <div class="viet-strip home-viet-strip"aria-hidden="false"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page">
+  <div class="page-wrapper">
+    <div class="page-header fade-in">
+      <h1 class="page-title">Hi, I'm <span>Ha</span>!</h1>
+      <div class="title-underline"><div class="bar"></div><div class="diamond"></div><div class="bar"></div></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-portrait-wrap fade-in fade-in-d1">
+        <div class="about-portrait-inner">
+          <img class="profile-photo" src="profile.JPG" alt="Ha Nguyen portrait">
+        </div>
+        <div class="portrait-side-deco">
+        </div>
+      </div>
+      <div class="about-text fade-in fade-in-d2">
+        <p>I'm an undergraduate student studying Operations and Information Management and Informatics at UMass Amherst. I work with Python, SQL, R, Tableau, and SAP, turning complex data into actionable insights and business solutions. I’m curious, creative, and always eager to learn and take on new challenges.</p>
+        <p>Outside of academics and tech, I love painting, especially watercolors and oils, traveling, and reading fiction books. Creativity and curiosity guide both my learning and personal adventures.</p>
+        <p class="project-link"><a onclick="showPage('projects')" id="nav-projects">Check out my professional projects and writing samples →</a></p>
+        <h3 class="section-subheading">✦ Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-tag">SQL</div><div class="skill-tag">Python</div>
+          <div class="skill-tag">R</div><div class="skill-tag">Oracle</div>
+          <div class="skill-tag">Tableau</div><div class="skill-tag">SAP S/4HANA</div>
+          <div class="skill-tag">SAP ERP</div><div class="skill-tag">Data Studio</div>
+          <div class="skill-tag">Microsoft Excel</div><div class="skill-tag">Salesforce</div>
+          <div class="skill-tag">Google Colab</div><div class="skill-tag">HTML/CSS</div>
+          <div class="skill-tag">JavaScript</div><div class="skill-tag">Figma</div>
+          <div class="skill-tag">Adobe Illustrator</div><div class="skill-tag">InDesign</div>
+        </div>
+      </div>
+    </div>
+    <div class="viet-strip" aria-hidden="false"></div>
+  </div>
+  <footer>✦ &nbsp; Hannia Nguyen 2027 &nbsp; ✦</footer>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="page">
+  <div class="page-wrapper">
+    <div class="page-header fade-in">
+      <span class="page-header-label">✦ &nbsp; The Work &nbsp; ✦</span>
+      <h1 class="page-title">Professional <span>Projects</span></h1>
+      <div class="title-underline"><div class="bar"></div><div class="diamond"></div><div class="bar"></div></div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card fade-in fade-in-d1">
+        <div class="project-card-top c1"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">Coronary Heart Disease Risk Prediction Analytics</h3>
+          <span class="project-date">March 2026 - May 2026</span>
+          <div class="project-tech"><span class="tech-pill">XLMiner</span><span class="tech-pill">Excel</span><span class="tech-pill">Machine Learning</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://drive.google.com/file/d/13VgHcuaglUeBXT90gcgegVeBGuffwHyN/view?usp=sharing" target="_blank" rel="noopener">Writing Report →</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-in fade-in-d2">
+        <div class="project-card-top c2"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">Impact of Biological and Lifestyle Factors on Medical Insurance Costs</h3>
+          <span class="project-date">March 2026 - April 2026</span>
+          <div class="project-tech"><span class="tech-pill">R</span><span class="tech-pill">Tidyverse</span><span class="tech-pill">ggplot2</span><span class="tech-pill">randomForest</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://drive.google.com/file/d/1h2Aid13N-34FBTrZb9FdmdoqvAVecRSq/view?usp=sharing" target="_blank" rel="noopener">Writing Report →</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-in fade-in-d3">
+        <div class="project-card-top c3"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">E-commerce Customer Behavior</h3>
+          <span class="project-date">November 2025</span>
+          <div class="project-tech"><span class="tech-pill">R</span><span class="tech-pill">Tidyverse</span><span class="tech-pill">ggplot2</span><span class="tech-pill">Data Wrangling</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/hannianguyen/ecommerce-customer-behavior" target="_blank" rel="noopener">Github →</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-in fade-in-d1">
+        <div class="project-card-top c1"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">Restaurant Recommendation Engine: Food Finder</h3>
+          <span class="project-date">March - April 2025</span>
+          <div class="project-tech"><span class="tech-pill">PHP</span><span class="tech-pill">MySQL</span><span class="tech-pill">Relational Database Design</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/hannianguyen/food-finder" target="_blank" rel="noopener">Github →</a>
+            <a class="project-link" href="https://drive.google.com/file/d/1Igc7cv0cnsDoNzxPUbue8N8-qaVBtez5/view" target="_blank" rel="noopener">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-in fade-in-d2">
+        <div class="project-card-top c2"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">DormDrop Landing Page</h3>
+          <span class="project-date">December 2025</span>
+          <div class="project-tech"><span class="tech-pill">HTML5</span><span class="tech-pill">CSS3</span><span class="tech-pill">UI Design</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/hannianguyen/dormdrop-website" target="_blank" rel="noopener">Github →</a>
+            <a class="project-link" href="https://hannianguyen.github.io/dormdrop-website/" target="_blank" rel="noopener">Live Demo →</a>
+            <a class="project-link" href="https://drive.google.com/file/d/1Bqp70ekJS3vNp-iV74QAWNyktMDj_zrM/view?usp=sharing" target="_blank" rel="noopener">Business Proposal →</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-in fade-in-d3">
+        <div class="project-card-top c3"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">Business Performance and Return Analysis</h3>
+          <span class="project-date">October 2025</span>
+          <div class="project-tech"><span class="tech-pill">Tableau</span><span class="tech-pill">Data Visualization</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://public.tableau.com/app/profile/hannia.nguyen/viz/BusinessPerformanceReturnAnalysis/ShippingOperationalEfficiency" target="_blank" rel="noopener">Report →</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card fade-in fade-in-d1">
+        <div class="project-card-top c1"></div>
+        <div class="project-card-body">
+          <h3 class="project-title">Quantitative Finance &amp; Risk Analytics Calculator</h3>
+          <span class="project-date">November 2025</span>
+          <div class="project-tech"><span class="tech-pill">Front-end Web Application</span></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/hannianguyen/calculator-suite" target="_blank" rel="noopener">Github →</a>
+            <a class="project-link" href="https://hannianguyen.github.io/calculator-suite/" target="_blank" rel="noopener">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-divider section-divider-spaced"></div>
+    <div class="viet-strip" aria-hidden="true"></div>
+  </div>
+  <footer>✦ &nbsp; Hannia Nguyen 2027 &nbsp; ✦</footer>
+</section>
+
+<!-- ARTWORK -->
+<section id="artwork" class="page">
+  <div class="page-wrapper">
+    <div class="page-header fade-in">
+      <span class="page-header-label">✦ &nbsp; Art &nbsp; ✦</span>
+      <h1 class="page-title">My <span>Gallery</span></h1>
+      <div class="title-underline"><div class="bar"></div><div class="diamond"></div><div class="bar"></div></div>
+    </div>
+    <div class="artwork-gallery fade-in fade-in-d2">
+      <div class="artwork-item tall">
+        <div class="artwork-placeholder p1 artwork-placeholder-tall">
+          <img class="artwork-photo" src="1.JPEG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="2.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="16.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="6.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="9.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="10.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="11.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="12.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="15.PNG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="18.PNG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="20.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="4.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="5.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="7.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="8.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="19.JPG" alt="Artwork">
+        </div>
+      </div>
+      <div class="artwork-item">
+        <div class="artwork-placeholder p2">
+          <img class="artwork-photo" src="17.PNG" alt="Artwork">
+        </div>
+      </div>
+    </div>
+    <div class="section-divider section-divider-spaced"></div>
+    <div class="viet-strip" aria-hidden="true"></div>
+  </div>
+  <footer>✦ &nbsp; Hannia Nguyen 2027 &nbsp; ✦</footer>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+  <div class="page-wrapper">
+    <div class="page-header fade-in">
+      <h1 class="page-title">Contact <span>Me</span></h1>
+      <div class="title-underline"><div class="bar"></div><div class="diamond"></div><div class="bar"></div></div>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info fade-in fade-in-d1">
+        <h3>✦ Let's Connect</h3>
+        <p>Send me a message or just say hi!</p>
+        <div class="contact-visual">
+          <img src="cafetrada.png" alt="Cafe Tra Da illustration">
+        </div>
+        <div class="contact-socials" aria-label="Contact links">
+          <a class="contact-social" href="mailto:hannia.hanguyen@gmail.com" aria-label="Email">
+            <span>Email</span>
+          </a>
+          <a class="contact-social" href="https://www.linkedin.com/in/hannia-nguyen/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <span>LinkedIn</span>
+          </a>
+          <a class="contact-social" href="https://github.com/hannianguyen" target="_blank" rel="noopener" aria-label="GitHub">
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+      <div class="fade-in fade-in-d2">
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div><label class="form-label" for="name">Your Name</label><input type="text" id="name" class="form-input" placeholder="Enter here…"></div>
+          <div><label class="form-label" for="cemail">Email Address</label><input type="email" id="cemail" class="form-input" placeholder="Enter here…"></div>
+          <div><label class="form-label" for="subject">Subject</label><input type="text" id="subject" class="form-input" placeholder="Enter here…"></div>
+          <div><label class="form-label" for="message">Message</label><textarea id="message" class="form-textarea" placeholder="Enter here…"></textarea></div>
+          <button type="submit" class="form-submit">✦ Send Message ✦</button>
+          <p id="form-msg" class="form-message">Thank you! I'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+    <div class="section-divider section-divider-spaced"></div>
+    <div class="viet-strip" aria-hidden="true"></div>
+  </div>
+  <footer>✦ &nbsp; Hannia Nguyen 2027 &nbsp; ✦</footer>
+</section>
+
+<script>
+  function showPage(id) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    const navEl = document.getElementById('nav-' + id);
+    if (navEl) navEl.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.getAttribute('data-theme') === 'dark';
+    const next = isDark ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    document.getElementById('toggle-icon').textContent = next === 'dark' ? '\u263D' : '\u2600';
+    document.getElementById('toggle-label').textContent = next === 'dark' ? 'Light' : 'Dark';
+    localStorage.setItem('ha-theme', next);
+  }
+
+  (function() {
+    const saved = localStorage.getItem('ha-theme');
+    if (saved) {
+      document.documentElement.setAttribute('data-theme', saved);
+      document.getElementById('toggle-icon').textContent = saved === 'dark' ? '\u263D' : '\u2600';
+      document.getElementById('toggle-label').textContent = saved === 'dark' ? 'Light' : 'Dark';
+    }
+  })();
+
+  function makePatternTile() {
+    const tile = document.createElement('div');
+    tile.className = 'viet-tile';
+    tile.innerHTML = '<div class="viet-panel"><div class="viet-field"><i class="viet-star viet-s1"></i><i class="viet-star viet-s2"></i><i class="viet-star viet-s3"></i><i class="viet-star viet-s4"></i><i class="viet-flower viet-c1"></i><i class="viet-half-flower viet-c2"></i><i class="viet-half-flower viet-c3"></i><i class="viet-half-flower viet-c4"></i><i class="viet-half-flower viet-c5"></i></div></div>';
+    return tile;
+  }
+
+  function fillPatternStrips() {
+    const tileWidth = 81;
+    document.querySelectorAll('.viet-strip').forEach(strip => {
+      strip.textContent = '';
+      const track = document.createElement('div');
+      track.className = 'viet-strip-track';
+      const needed = Math.max(12, Math.ceil(window.innerWidth / tileWidth) + 2);
+      for (let i = 0; i < needed; i += 1) {
+        track.appendChild(makePatternTile());
+      }
+      strip.appendChild(track);
+    });
+  }
+
+  fillPatternStrips();
+  window.addEventListener('resize', fillPatternStrips);
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const msg = document.getElementById('form-msg');
+    msg.style.display = 'block';
+    e.target.querySelectorAll('input, textarea').forEach(el => el.value = '');
+    setTimeout(() => msg.style.display = 'none', 5000);
+  }
+</script>
+</body>
+</html>
